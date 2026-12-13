@@ -122,3 +122,8 @@ body{overflow-x:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-righ
   .paper p{font-size:.88rem}
   .grid{grid-template-columns:1fr}
 }
+
+/* Assinatura abaixo do título */
+.hero h1{margin:0 0 .5rem}
+.by{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--sage);margin-bottom:1.4rem}
+@media (max-width:600px){.by{font-size:1.15rem}}
