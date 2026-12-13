@@ -74,3 +74,51 @@ dialog[open]{animation:pop .35s ease}
 .sign em{color:var(--g);font-size:1.6rem}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+
+/* ===== Responsivo / celular ===== */
+html{-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{overflow-x:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-tap-highlight-color:transparent}
+.stage{overflow-x:clip}
+.btn,.chip,.x{min-height:44px}
+.modal{max-height:86vh;max-height:86dvh;-webkit-overflow-scrolling:touch}
+.x{min-width:44px;top:.3rem;right:.4rem}
+
+@media (hover:none){
+  .mini:hover{transform:none;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03))}
+  .primary:hover{transform:none}
+  .mini:active{transform:scale(.97)}
+}
+
+@media (max-width:600px){
+  .hero{padding:2.8rem 1.1rem .5rem}
+  .eyebrow{font-size:.64rem;letter-spacing:.22em}
+  .lead{font-size:1.2rem}
+  .text{font-size:.95rem}
+  .stage{padding:1.6rem .75rem 2.2rem}
+  .pile{width:min(330px,84vw);aspect-ratio:5/7.7}
+  .pile::before{transform:rotate(-5deg) translate(-9px,5px)}
+  .pile::after{transform:rotate(4deg) translate(8px,4px)}
+  .front{padding:1.3rem 1.15rem}
+  .num{font-size:1.9rem}
+  .paper h2{font-size:1.4rem}
+  .paper p{font-size:.92rem;line-height:1.5}
+  .q{font-size:1.1rem}
+  .actions{flex-direction:column;width:min(330px,84vw);margin-top:1.8rem}
+  .actions .btn{width:100%}
+  .all{padding:1.5rem 1rem 3rem}
+  .all h2{font-size:2rem}
+  .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin-inline:-1rem;padding:.2rem 1rem;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto}
+  .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .mini{min-height:150px;padding:.9rem}
+  .mini strong{font-size:1.05rem}
+  dialog{padding:.6rem}
+  .modal{width:94vw;padding:1.6rem 1.3rem}
+}
+@media (max-width:360px){
+  .pile{aspect-ratio:5/8.6}
+  .paper h2{font-size:1.28rem}
+  .paper p{font-size:.88rem}
+  .grid{grid-template-columns:1fr}
+}
