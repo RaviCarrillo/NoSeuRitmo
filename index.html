@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baralho no seu Ritmo</title>
+<meta name="description" content="Pequenos convites para viver o fim de ano no seu ritmo. Feito com carinho, por Paula Duarte.">
+<meta name="theme-color" content="#023C13">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sprout" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 78V44"/><path d="M50 56C37 56 32 47 32 38c11 0 18 6 18 18Z"/><path d="M50 48c11 0 18-6 18-16-11 0-18 6-18 16Z"/></g></symbol>
+</svg>
+
+<header class="hero">
+  <p class="eyebrow">Feito com carinho, por Paula Duarte</p>
+  <h1>Baralho no seu <em>Ritmo</em></h1>
+  <p class="lead" id="lead"></p>
+  <p class="text">Tire uma carta, acolha a reflexão e leve consigo um lembrete: você não precisa seguir todas as regras, atender a todas as expectativas ou ter tudo sob controle. É possível fazer escolhas com mais presença, flexibilidade e conexão com o que importa 💛</p>
+</header>
+
+<main>
+  <section class="stage" aria-label="Tirar uma carta">
+    <div class="pile">
+      <button class="card" id="card" aria-label="Virar a carta do topo do baralho">
+        <div class="face back">
+          <div class="frame"><svg class="ico"><use href="#sprout"/></svg><span class="cap">no seu</span><span class="cap2">ritmo</span></div>
+        </div>
+        <div class="face front paper" id="face" aria-live="polite"></div>
+      </button>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="draw">Tirar uma carta</button>
+      <button class="btn ghost" id="openLetter">Uma carta para você</button>
+    </div>
+  </section>
+
+  <section class="all" id="todas" aria-label="Todas as cartas">
+    <h2>Todas as <em>cartas</em></h2>
+    <p class="sub">Prefere escolher? Toque em qualquer uma para abrir.</p>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+
+<footer>
+  <svg class="ico sm"><use href="#sprout"/></svg>
+  <p>Baralho no seu Ritmo · Fim de ano 2026<br>Feito com carinho, por Paula Duarte</p>
+</footer>
+
+<dialog id="dlg"><div class="paper modal"><button class="x" aria-label="Fechar" data-close>×</button><div id="dlgBody"></div></div></dialog>
+
+<dialog id="letter"><div class="paper modal letter"><button class="x" aria-label="Fechar" data-close>×</button>
+  <div class="meta"><span class="cat">Carta de apresentação</span></div>
+  <h2>Um convite, não uma lista de tarefas.</h2>
+  <p>Este baralho foi preparado com carinho para acompanhar você neste fim de ano.</p>
+  <p>Aqui não existem respostas certas, regras para seguir ou uma ordem de cartas a cumprir.</p>
+  <p>Você pode tirar uma carta por curiosidade, escolher aquela que chamou sua atenção, guardar uma pergunta para outro momento ou simplesmente não se identificar com alguma delas.</p>
+  <p>Não precisa fazer todas. Não precisa concordar com tudo.</p>
+  <p>Que essas pequenas reflexões sejam companhia, e não cobrança.</p>
+  <p class="sign">Com carinho,<br><em>Paula.</em></p>
+</div></dialog>
+
+<script src="cards.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
